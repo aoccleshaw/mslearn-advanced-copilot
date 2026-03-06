@@ -11,6 +11,58 @@ Gain more practical experience by using this repository that contains a Python W
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
 1. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
 
+## Running the Project
+
+This is a Python FastAPI application that provides a Travel Weather API.
+
+### Prerequisites
+
+- Python 3.10 or higher
+- pip (Python package installer)
+
+### Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+   cd mslearn-advanced-copilot
+   ```
+
+2. Create a virtual environment (optional but recommended):
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+### Running the Application
+
+Start the FastAPI server:
+```bash
+uvicorn main:app --reload
+```
+
+The application will be available at `http://localhost:8000`.
+
+- API documentation: `http://localhost:8000/docs`
+- Root redirects to docs: `http://localhost:8000/`
+
+### Running Tests
+
+Run the tests using pytest:
+```bash
+pytest test_main.py
+```
+
+Or run all tests:
+```bash
+pytest
+```
+
 ## 💪🏽 Exercise
 The current API is not exposing country/{country} which needs to be implemented to list cities. The route should allow only GET HTTP requests with a JSON response providing information from the historical high and low for that country, city, and given month.
 
